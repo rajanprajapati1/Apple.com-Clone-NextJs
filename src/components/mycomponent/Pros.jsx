@@ -23,7 +23,7 @@ const Pros = () => {
                         You can choose a payment option that works for you, pay less with a trade‑in, connect your new iPhone to your carrier and get set up quickly.
                         You can also chat with a Specialist anytime.
 
-                    </p><Link href={"*"} className='linkify mt-5 text-blue-600 mb-2 font-normal text-base flex items-center mix-blend-multiply hover:underline '>
+                    </p><Link href={"/learn-more"} className='linkify mt-5 text-blue-600 mb-2 font-normal text-base flex items-center mix-blend-multiply hover:underline '>
                         Learn More
                         <MdKeyboardArrowRight />
                     </Link>

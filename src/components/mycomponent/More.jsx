@@ -17,7 +17,7 @@ const More = () => {
                         <h1 className='mt-5 text-2xl font-semibold p-4'>
                         Bundle four Apple services. <br /> And enjoy more for less.
                         </h1>
-                    <Link href={"*"} className='flex items-center justify-center text-blue-600 '>
+                    <Link href={"/learn-more"} className='flex items-center justify-center text-blue-600 '>
                     Try it free . Learn more <MdKeyboardArrowRight/>
                     </Link>
                     </div>

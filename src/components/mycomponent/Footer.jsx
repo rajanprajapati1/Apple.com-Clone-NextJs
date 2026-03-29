@@ -33,7 +33,7 @@ const Footer = () => {
                 </main>
 
                 <div className='shop w-[80%] h-9  mt-14  '>
-                    <span className='mx-3 text-gray-700 text-sm' >More ways to shop <Link className='text-blue-700 underline mx-1' href={"/"}>Find an Apple Store</Link> or <Link className='text-blue-700 underline mx-1' href={"/"}>other retailer</Link> near you. Or call 000800 040 1966.
+          <span className='mx-3 text-gray-700 text-sm' >More ways to shop <Link className='text-blue-700 underline mx-1' href={"/find-a-store"}>Find an Apple Store</Link> or <Link className='text-blue-700 underline mx-1' href={"/shop"}>other retailer</Link> near you. Or call 000800 040 1966.
                     </span>
                 </div>
             </section>

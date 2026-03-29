@@ -8,7 +8,7 @@ const page = () => {
     const { Cart } = useApple();
 
     const totalPrice = Cart.map((total, index) => {
-        const price = total.model.full_price ? parseFloat(total.model.full_price.replace(/[^\d.]/g, '')) : 0;
+        const price = total.model?.full_price ? parseFloat(total.model.full_price.replace(/[^\d.]/g, '')) : 0;
         return price * (total?.quantity || 1);
     })
     const TotalPay = totalPrice.reduce((total, item) => {

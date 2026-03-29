@@ -43,7 +43,7 @@ const ProductList = () => {
               <span className='description my-2 text-center font-normal'>{val.description}</span>
               <span className='price pt-7'>{val.price}</span>
               <Link href={`/store/buyphone/${val?.name}`}>  <button className={`text-white my-4 bg-blue-600 font-medium text-sm active:bg-blue-500 cursor-pointer rounded-full px-3 h-6`}> Buy </button></Link>
-              <Link className='linkbuy text-blue-500 mb-2 font-medium text-[13px] flex items-center hover:underline py-2' href="*">Learn More <MdKeyboardArrowRight /></Link>
+              <Link className='linkbuy text-blue-500 mb-2 font-medium text-[13px] flex items-center hover:underline py-2' href={`/store/buyphone/${val?.name}`}>Learn More <MdKeyboardArrowRight /></Link>
               <div className='line my-3 w-[80%] h-[1px] bg-gray-300 '></div>
               {RenderOtherData(val)}
               <div className='my-3 w-[80%] h-[1px] bg-gray-300 '></div>
@@ -52,8 +52,8 @@ const ProductList = () => {
         </div>
       </div>
       <div className='linkdiv w-full flex justify-center items-center h-24 gap-7'>
-         <Link href={"*"} className='text-blue-500 mb-2 font-normal text-xl flex items-center  hover:underline py-2' > Compare all iPhone models  <MdKeyboardArrowRight  /></Link>
-         <Link href={"*"} className='text-blue-500 mb-2 font-normal text-xl flex items-center  hover:underline py-2' > Shop iPhone  <MdKeyboardArrowRight  /></Link>
+         <Link href={"/compare"} className='text-blue-500 mb-2 font-normal text-xl flex items-center  hover:underline py-2' > Compare all iPhone models  <MdKeyboardArrowRight  /></Link>
+         <Link href={"/shop-iphone"} className='text-blue-500 mb-2 font-normal text-xl flex items-center  hover:underline py-2' > Shop iPhone  <MdKeyboardArrowRight  /></Link>
          </div>
     </div>
   </>

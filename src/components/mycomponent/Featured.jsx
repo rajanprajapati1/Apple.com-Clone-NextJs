@@ -17,7 +17,7 @@ const Featured = () => {
                             <h1 className='font-semibold text-3xl text-center py-6  px-10'>{val.title}</h1>
                             <p className='text-sm w-11/12'>{val.subtitle}</p>
                             <div className="link">
-                                <Link href={"*"} className='linkify text-blue-600  font-normal text-base flex items-center mix-blend-multiply hover:underline mt-4'>
+                                <Link href={`/${val.title.toLowerCase().replace(/\s+/g, '-')}`} className='linkify text-blue-600  font-normal text-base flex items-center mix-blend-multiply hover:underline mt-4'>
                                     {val.link} <MdKeyboardArrowRight />
                                 </Link>
                             </div>
@@ -41,7 +41,7 @@ const Featured = () => {
 
 
             <div className="link w-full flex items-center justify-center h-[20vh]">
-                <Link href={"*"} className='linkify text-blue-600 mt-5 font-normal text-xl flex items-center mix-blend-multiply hover:underline '>
+                <Link href={"/accessories"} className='linkify text-blue-600 mt-5 font-normal text-xl flex items-center mix-blend-multiply hover:underline '>
                     Shop all iPhone accessories <MdKeyboardArrowRight />
                 </Link>
             </div>
@@ -54,7 +54,7 @@ const Featured = () => {
                         <h1 className='font-semibold text-xl py-3'>{val.title}</h1>
                         <h2 className='h-12'>{val.description}</h2>
                         <span>{val.phone || "-"}</span>
-                        <Link href={"*"} className='linkify text-blue-600 mt-5 font-normal text-xl  flex items-center mix-blend-multiply hover:underline '>
+                        <Link href={`/${val.title.toLowerCase().replace(/\s+/g, '-')}`} className='linkify text-blue-600 mt-5 font-normal text-xl  flex items-center mix-blend-multiply hover:underline '>
                             {val.link} <MdKeyboardArrowRight />
                         </Link>
                     </div>

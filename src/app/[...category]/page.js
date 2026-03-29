@@ -7,8 +7,10 @@ import Link from 'next/link';
 
 // Use the dynamic params to show content specific to the category
 const CategoryPage = ({ params }) => {
-    // Basic formatting for the category title
-    const categoryTitle = params.category ? params.category.charAt(0).toUpperCase() + params.category.slice(1).replace('-', ' & ') : 'Category';
+    // Basic formatting for the category title. params.category is now an array.
+    const pathArray = params.category || [];
+    const lastSegment = pathArray[pathArray.length - 1] || 'category';
+    const categoryTitle = lastSegment.charAt(0).toUpperCase() + lastSegment.slice(1).replace(/-/g, ' ');
 
     return (
         <div className='w-full h-auto flex flex-col'>
@@ -67,7 +69,9 @@ const CategoryPage = ({ params }) => {
 export default CategoryPage;
 
 export function generateMetadata({ params }) {
-    const title = params.category ? params.category.charAt(0).toUpperCase() + params.category.slice(1).replace('-', ' & ') : 'Category';
+    const pathArray = params.category || [];
+    const lastSegment = pathArray[pathArray.length - 1] || 'category';
+    const title = lastSegment.charAt(0).toUpperCase() + lastSegment.slice(1).replace(/-/g, ' ');
     return {
         title: `Shop ${title} - Apple (IN)`,
         description: `Buy the latest ${title} products.`

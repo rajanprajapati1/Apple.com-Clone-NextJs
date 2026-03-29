@@ -45,14 +45,24 @@ const Navbar = () => {
                                 <div key={index} className="mt-10">
                                     <h2 className="text-xs text-gray-500">{item.title}</h2>
                                     <ul>
-                                        {item.items.map((subItem, subIndex) => (
-                                            <li className={` my-2 text-black ${index === 0 ? 'font-semibold text-2xl' : 'text-sm font-medium'}`} key={subIndex}>{subItem}</li>
-                                        ))}
+                                        {item.items.map((subItem, subIndex) => {
+                                            const itemSlug = subItem.trim().replace(/ & /g, '-').replace(/\s+/g, '-').replace(/\+/g, '').toLowerCase();
+                                            return (
+                                                <li className={` my-2 text-black ${index === 0 ? 'font-semibold text-2xl' : 'text-sm font-medium hover:underline'}`} key={subIndex}>
+                                                    <Link href={`/${itemSlug}`}>{subItem}</Link>
+                                                </li>
+                                            );
+                                        })}
                                         <div className="mt-5 mb-11">
                                             
-                                        {item?.other?.map((sub, i) =>
-                                            <li className=" text-gray-800 font-semibold text-sm" key={i}>{sub}</li>
-                                        )}
+                                        {item?.other?.map((sub, i) => {
+                                            const subSlug = sub.trim().replace(/ & /g, '-').replace(/\s+/g, '-').toLowerCase();
+                                            return (
+                                                <li className=" text-gray-800 font-semibold text-sm hover:underline my-2" key={i}>
+                                                    <Link href={`/${subSlug}`}>{sub}</Link>
+                                                </li>
+                                            );
+                                        })}
                                         </div>
                                     </ul>
                                 </div>

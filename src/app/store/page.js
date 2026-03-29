@@ -34,11 +34,11 @@ const page = () => {
             <div className="quicklink h-52 flex flex-col px-28  gap-5 justify-center w-full">
                 <h1 className='ml-4 text-2xl font-semibold'>Quick Links</h1>
                 <div className="links flex gap-4">
-                    <Link className='border rounded-3xl py-3 font-semibold text-xs hover:bg-black hover:text-white transition-all ease-in px-6' href={"/"}>
+                    <Link className='border rounded-3xl py-3 font-semibold text-xs hover:bg-black hover:text-white transition-all ease-in px-6' href={"/order-status"}>
                         Order Status </Link>
-                    <Link className='border rounded-3xl py-3 font-semibold text-xs hover:bg-black hover:text-white transition-all ease-in px-6' href={"/"}>
+                    <Link className='border rounded-3xl py-3 font-semibold text-xs hover:bg-black hover:text-white transition-all ease-in px-6' href={"/shopping-help"}>
                         Shopping Help </Link>
-                    <Link className='border rounded-3xl py-3 font-semibold text-xs hover:bg-black hover:text-white transition-all ease-in px-6' href={"/"}>
+                    <Link className='border rounded-3xl py-3 font-semibold text-xs hover:bg-black hover:text-white transition-all ease-in px-6' href={"/your-saves"}>
                         Your Saves</Link>
                 </div>
             </div>

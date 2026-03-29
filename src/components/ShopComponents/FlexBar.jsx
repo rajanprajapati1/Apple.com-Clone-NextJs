@@ -22,7 +22,7 @@ const FlexBar = () => {
                     />
                     <div className="list flex flex-col ">
                         <span className='text-[15px] font-semibold'>Need shopping help?</span>
-                        <Link className='text-blue-700 flex items-center gap-6 text-sm' href={"/"}>Ask a Specialist<MdChevronRight/></Link>
+                        <Link className='text-blue-700 flex items-center gap-6 text-sm' href={"/ask-a-specialist"}>Ask a Specialist<MdChevronRight/></Link>
                     </div>
                 </div>
                 <div className="box flex items-center gap-4">
@@ -32,7 +32,7 @@ const FlexBar = () => {
                     </svg>
                     <div className="list flex flex-col">
                         <span className='text-[15px] font-semibold'>Visit an Apple Store</span>
-                        <Link className='text-blue-700 flex items-center gap-2 text-sm' href={"/"}>Find one near you <MdChevronRight/> </Link>
+                        <Link className='text-blue-700 flex items-center gap-2 text-sm' href={"/find-a-store"}>Find one near you <MdChevronRight/> </Link>
                     </div>
                 </div>
             </div>

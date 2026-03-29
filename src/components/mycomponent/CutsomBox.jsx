@@ -12,7 +12,7 @@ const CustomBox = ({val ,width ,
         <span>{subtitle}</span>
       </div>
       <div className="link">
-        <Link href={"*"} className='linkify text-blue-600 mb-2 font-normal text-base flex items-center mix-blend-multiply hover:underline '>
+        <Link href={`/${link ? link.split(' ')[0].toLowerCase() : 'learn-more'}`} className='linkify text-blue-600 mb-2 font-normal text-base flex items-center mix-blend-multiply hover:underline '>
           {link} <MdKeyboardArrowRight />
         </Link>
       </div>
