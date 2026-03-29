@@ -5,7 +5,7 @@ import "./globals.css"
 
 export default function NotFound() {
     return (
-        <divn className={`notfound h-screen w-full flex  flex-col gap-7 items-center justify-center  text-center`}>
+        <div className={`notfound h-screen w-full flex  flex-col gap-7 items-center justify-center  text-center`}>
             <h1 className='title text-center font-semibold  text-5xl'>
                 The page you’re looking <br /> for can’t be found.
             </h1>
@@ -14,7 +14,7 @@ export default function NotFound() {
                 <input style={{width : "490px"}} type="text" placeholder='Search apple.com' className='ml-4 outline-none border-none h-12 text-sm' />
             </div>
             <Link className='flex items-center text-blue-500 hover:underline ' href="/">Or see our site map <MdChevronRight/></Link>
-        </divn>
+        </div>
     )
 }
 

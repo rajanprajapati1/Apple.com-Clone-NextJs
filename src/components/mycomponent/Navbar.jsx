@@ -71,8 +71,9 @@ const Navbar = () => {
                     <RxCross2 className="text-[30px]" onClick={() => SetIsOpen(false)} />
                 </div>
                 {appleProducts.map((val, i) => {
+                    const cleanVal = val.replace(/ & /g, '-').replace(/\s+/g, '-').toLowerCase();
                     return <Link
-                    href={val.toLowerCase()}
+                    href={`/${cleanVal}`}
                         onMouseEnter={() => handleMouseEnterValue(val)}
                         onMouseLeave={() => handleMouseLeaveValue()}
                         className="links text-[12px]" key={i}>{val}
